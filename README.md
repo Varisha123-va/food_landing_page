@@ -9,5 +9,4 @@ Yeh ek responsive landing page hai jo food delivery service ke liye design kiya 
 - HTML5
 - CSS3
 
-## 📸 Preview
-![Food Landing Page](food.png)
+
